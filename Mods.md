@@ -1,17 +1,17 @@
 <h2 id="top">Mod Versions and What They're Compatible With.</h2>
 <p>This mod is compatible with any & all mods that you have in your mods folder. There are no setbacks as long as you have the correct mod versions for the following mods (see <a href="#foot">footer</a>):</p>
 <ol>
- <li>Unknown Mod MCV1.19.2 builds <a href="https://github.com/devonk15/unknown-mod/releases/tag/0.1.0" target="_blank">1</a> & <a href="https://github.com/devonk15/unknown-mod/releases/tag/0.1.0%2Bbuild.2" target="_blank">2</a>:</li>
+ <h3><li>Unknown Mod MCV1.19.2 builds <a href="https://github.com/devonk15/unknown-mod/releases/tag/0.1.0" target="_blank">1</a> & <a href="https://github.com/devonk15/unknown-mod/releases/tag/0.1.0%2Bbuild.2" target="_blank">2</a>:</li></h3>
  <ul>
   <li><a href="https://modrinth.com/mod/fabric-api/version/0.76.0+1.19.2" target="_blank">Fabric API v0.76.0+1.19.2</a></li>
   <li><a href="https://modrinth.com/mod/modmenu/version/4.0.6" target="_blank">Mod Menu v4.0.6+1.19.2</li>
  </ul>
- <li>Unknown Mod MCV1.19.3 build <a href="https://github.com/devonk15/unknown-mod/releases/tag/0.2.0" target="_blank">1</a>:</li>
+ <h3><li>Unknown Mod MCV1.19.3 build <a href="https://github.com/devonk15/unknown-mod/releases/tag/0.2.0" target="_blank">1</a>:</li></h3>
  <ul>
   <li><a href="https://modrinth.com/mod/fabric-api/version/0.76.0+1.19.3" target="_blank">Fabric API v0.76.0+1.19.3</a></li>
   <li><a href="https://modrinth.com/mod/modmenu/version/5.0.0" target="_blank">Mod Menu v5.0.0+1.19.3</a></li>
  </ul>
- <li>Unknown Mod MCV1.19.4 build <a href="https://github.com/devonk15/unknown-mod/releases/tag/0.3.0" target="_blank">1</a>:</li>
+ <h3><li>Unknown Mod MCV1.19.4 build <a href="https://github.com/devonk15/unknown-mod/releases/tag/0.3.0" target="_blank">1</a>:</li></h3>
  <ul>
   <li><a href="" target="_blank">Fabric API v0.87.2+1.19.4</a></li>
  </ul>

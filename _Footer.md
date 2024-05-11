@@ -1,1 +1,0 @@
-(If any of the mods have later versions that are compatible with the minecraft version listed, it will work. Also, any mods that aren't listed in here are, of course, completely compatible and do not need a specific version in order for my mod to work, nor will there be any problems.)

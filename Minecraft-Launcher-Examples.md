@@ -13,6 +13,10 @@
 
 * [ATLauncher](https://atlauncher.com/downloads) - I have not used this launcher, but from the description, it allows you to play with different Modpacks (packages that have mods that are all compatible with each other and easier for adventurous players) and install Modpacks from websites like [CurseForge](curseforge.com), [Modrinth](modrinth.com), and [Technic](https://www.technicpack.net).
 
-* []()
+* [Prism Launcher](https://prismlauncher.org/download/?from=button) - I have not used this launcher, but from what I can see from the main page, this launcher is somewhat like [ATLauncher](https://atlauncher.com/downloads), [CurseForge Launcher](https://www.curseforge.com/download/app), and [TLauncher](https://tlauncher.org/en/).
 
 The ones I've listed are ones you can try out for yourself and see which one you like the most and recommend to others. But, at the end of the day, these are just my opinions, so don't just follow my word and do that research for yourself. Overall, there are probably tons and tons of Minecraft launchers out there that are currently in development/or so few people use them that no one yet knows of their existence.
+
+That's all the reviews I have for each of the launchers I've found or used before. If you want to, the rest can be found at the link below this sentence.
+
+*`Source`: All launchers listed were from [here](www.google.com/search?client=opera-gx&q=other+minecraft+launchers&ie=UTF-8&oe=UTF-8)*

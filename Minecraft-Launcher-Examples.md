@@ -9,7 +9,8 @@
 * [TLauncher](https://tlauncher.org/en/) - Used. Whilst I used this launcher, it was pretty confusing to navigate and configure. But, overall was quite a useful launcher as it had the capability to create an account on the launchers website and the user wouldn't have to worry about buying a Minecraft account from the [official website](minecraft.net). From what I can see from the main page of the website, you are able to play on both your phone (pocket edition of Minecraft) and computer.  
 * [CurseForge Launcher](https://www.curseforge.com/download/app) - Used. Since the launcher was directly from the famous CurseForge website, it was quite easy to download mods and modpacks but navigating the launcher was quite confusing. Also, the way to startup the launcher was more confusing than it needed to be.
 
-### The following are other examples of Minecraft launchers that are either popular or known to the Minecraft community:
+### Minecraft launchers that are either popular or known to the Minecraft community
+
 * [ATLauncher](https://atlauncher.com/downloads) - I have not used this launcher, but from the description, it allows you to play with different Modpacks (packages that have mods that are all compatible with each other and easier for adventurous players) and install Modpacks from websites like [CurseForge](curseforge.com), [Modrinth](modrinth.com), and [Technic](https://www.technicpack.net).
 
 * []()

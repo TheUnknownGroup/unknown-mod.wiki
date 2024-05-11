@@ -1,7 +1,7 @@
 ## Minecraft Launchers
 ***NOTE: Almost all of these launchers require you to buy a Minecraft account. Also, each of the launchers linked have a tutorial on how to download and configure them.***  
 
-### Minecraft launchers I've personally used or I am currently using are:
+### Minecraft launchers I have personally used or I am using
 * [MultiMC](https://multimc.org/#Download) - Using. The framework is more for people who are into programming, but is still able to be used by anyone. Doesn't require you to buy before hand, in other words, a free download, but you must have a Minecraft account.
 * [Minecraft Launcher](https://www.minecraft.net/en-us/download) - Used. Pretty easy to understand and figure out what buttons do what and isn't confusing, making it accessible for anyone. The link I gave is to a direct download of the launcher itself, but once again you must have a Minecraft account if you want to use the full access of Minecraft. This launcher allows you to play a trial version to help you understand the game, and after you get a Minecraft account, you'll be able to use the same launcher to play the full version of Minecraft.
 * [Lunar Client](https://www.lunarclient.com/download) - Used. Once again, pretty easy to navigate and figure out what buttons do what. This launcher also allows you to pick what addons you want to use in the world/server. This launcher is quite popular for those who grind and play Hypixel all day everyday.

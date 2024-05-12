@@ -19,4 +19,4 @@ The ones I've listed are ones you can try out for yourself and see which one you
 
 That's all the reviews I have for each of the launchers I've found or used before. If you want to, the rest can be found at the link below this sentence.
 
-*`Source`: All launchers listed were from [here.](www.google.com/search&q=other+minecraft+launchers&ie=UTF-8&oe=UTF-8)*
+`Source`: All launchers listed were from [here.](www.google.com/search&q=other+minecraft+launchers)

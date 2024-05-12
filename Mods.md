@@ -27,6 +27,6 @@ This mod is compatible with any & all mods that you have in your mods folder. Th
 
 If any of the mods have later versions that are compatible with the Minecraft version listed, it will work. Also, any mods that aren't listed in here are, of course, completely compatible and do not need a specific version in order for my mod to work, nor will there be any problems.  
 
-<sup>`[1]`</sup> means `Any version from here on that is compatible with Minecraft version 1.19.3 will work.`
+<sup>`[1]`</sup> means `Any version of Unknown Mod from here on that is compatible with their corresponding Minecraft version, will work.`
 
 **NOTE: Sorry that the Fabric API's are the very latest version for each Minecraft version, I'll try to change the .jar file so then you won't HAVE to use the very recent version. Also, the 1.20.5 version of the `Unknown Mod` requires java version 21.**

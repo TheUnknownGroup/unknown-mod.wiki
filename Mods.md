@@ -4,7 +4,7 @@
 
 This mod is compatible with any & all mods that you have in your mods folder. There are no setbacks as long as you have the correct mod versions for the following mods (see footer):
 
-1. Unknown Mod MCV1.19.2 builds [1](https://github.com/devonk15/unknown-mod/releases/tag/0.1.0) & [2](https://github.com/devonk15/unknown-mod/releases/tag/0.1.0%2Bbuild.2):
+1. Unknown Mod MCV1.19.2 build [1](https://github.com/devonk15/unknown-mod/releases/tag/0.1.0):
    * [Fabric API v0.58.6+1.19.2](https://modrinth.com/mod/fabric-api/version/0.58.6+1.19.2) <sup>[1]</sup>
    * [Mod Menu v4.0.6+1.19.2](https://modrinth.com/mod/modmenu/version/4.0.6) <sup>[1]</sup>
 1. Unknown Mod MCV1.19.3 build [1](https://github.com/devonk15/unknown-mod/releases/tag/0.2.0):
